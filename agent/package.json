@@ -1,0 +1,1 @@
+{"dependencies":{"ethers":"^6.13.0"},"description":"TokenGuard — a token safety checker agent for Agent Games Wildcard (zkVerify). Checks a BSC token contract and returns an honest safety verdict.","engines":{"node":">=20"},"license":"MIT","main":"server.js","name":"tokenguard","scripts":{"start":"node server.js"},"type":"module","version":"1.0.0"}
