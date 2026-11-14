@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.ptau
+*.wtns
+tokenguard_score_js/
+*.sym
