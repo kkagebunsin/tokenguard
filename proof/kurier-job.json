@@ -1,0 +1,8 @@
+{
+  "jobId": "644c93a2-e051-11f1-bb46-22f5290c9c2d",
+  "optimisticVerify": "success",
+  "proof": "usdt",
+  "submittedAt": "2026-11-15T00:33:00+07:00",
+  "vkRegistered": false,
+  "note": "Full verification key submitted inline; no register-vk call (placement only authenticates submit-proof path)"
+}

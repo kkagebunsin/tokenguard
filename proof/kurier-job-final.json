@@ -1,0 +1,14 @@
+{
+  "jobId": "644c93a2-e051-11f1-bb46-22f5290c9c2d",
+  "status": "Finalized",
+  "proofType": "groth16",
+  "chainId": null,
+  "createdAt": "2026-11-14T17:32:40.000Z",
+  "updatedAt": "2026-11-14T17:33:03.000Z",
+  "proofOptions": {},
+  "txHash": "0x06698fca4af8caaa83cd0ffbc50802bbe5e1d72f893eb2466d0b40de3f9c0774",
+  "txExplorerUrl": "https://zkverify-testnet.subscan.io/extrinsic/0x06698fca4af8caaa83cd0ffbc50802bbe5e1d72f893eb2466d0b40de3f9c0774",
+  "blockHash": "0x5e731776959217b7f516b8cf54dc21d49a8b00b374d0952dacf8790155fc8aac",
+  "blockExplorerUrl": "https://zkverify-testnet.subscan.io/block/0x5e731776959217b7f516b8cf54dc21d49a8b00b374d0952dacf8790155fc8aac",
+  "aggregationDetails": null
+}
