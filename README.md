@@ -16,3 +16,4 @@ money on it. Live endpoint: https://43-156-135-244.nip.io
 
 Optional AI explanation uses Xingchi gpt-6.1-sol via `XINGCHI_API_KEY`;
 it never changes the verdict or the score.
+Powered by [vsllm.cc](https://vsllm.cc)
